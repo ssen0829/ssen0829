@@ -2,7 +2,7 @@
 
 ### Hi! I'm ssen. 👋
 
-I'm a 1st-year M.S. student at 🎓 **UESTC** (Class of 2029), studying **AI Infra** and **Distributed Systems**.
+I'm a 1st-year M.S. student at 🎓 **UESTC** (2026–2029), studying **AI Infra** and **Distributed Systems**.
 
 
 ---
