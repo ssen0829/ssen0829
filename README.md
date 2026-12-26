@@ -16,4 +16,9 @@ I'm a 1st-year M.S. student at 🎓 **UESTC** (2026–2029), studying **AI Infra
 [![CSDN](https://img.shields.io/badge/CSDN-Blog-fc5531?style=flat-square&logo=csdn&logoColor=white)](https://blog.csdn.net/2301_76594473?type=blog)
 [![Gmail](https://img.shields.io/badge/Gmail-c202rr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:c202rr@gmail.com)
 
+<br>
+
+**Focus:** Kernel Optimization (Triton / Ascend NPU) · LLM Inference (vLLM) · Distributed Systems
+**Stack:** `C/C++` · `Python` · `PyTorch` · `CUDA` · `CANN` · `Linux`
+
 </div>
