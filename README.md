@@ -18,7 +18,7 @@ I'm a 1st-year M.S. student at 🎓 **UESTC** (2026–2029), studying **AI Infra
 
 <br>
 
-**Focus:** Kernel Optimization (Triton / Ascend NPU) · LLM Inference (vLLM) · Distributed Systems
+**Focus:** Kernel Optimization (Triton / Ascend NPU) · LLM Inference (vLLM) · Distributed Systems<br>
 **Stack:** `C/C++` · `Python` · `PyTorch` · `CUDA` · `CANN` · `Linux`
 
 </div>
